@@ -27,7 +27,7 @@ author_profile: true
 ## PhD Theses
 * Kostis Michailidis, Ph.D. KU Leuven, Belgium, 2027 (expected)
   * [Doctoral Thesis: From Natural Language to Constraint Models]()
-* Leon Lan, Ph.D. Vrije Universiteit, Netherlands, 2026 (expected)
+* Leon Lan, Ph.D. Vrije Universiteit, Netherlands, 2027 (expected)
   * [Doctoral Thesis: Routing and Scheduling: Software, Models, and Algorithms]() 
 * Zohair Shafi, Ph.D. Northeastern University, USA, 2026
   * [Doctoral Thesis: Trustworthy Machine Learning]()
