@@ -159,6 +159,7 @@ author_profile: true
 
 
 ## Patents
+* `2026-0397485` [Large language model guardrails](https://patents.google.com/patent/US20260397485A1/en)
 * `2025-0307707` [Evaluating probabilistic fairness of machine learning classification models](https://patents.google.com/patent/US20250307707A1/en)
 * `2025-0278771` [Cross-System Recommenders](https://patents.google.com/patent/US20250278771A1/en)
 * `2024-12169870` [Automatic data-driven optimization of a target outcome using machine learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=tOgYtHkAAAAJ&pagesize=80&sortby=pubdate&citation_for_view=tOgYtHkAAAAJ:PVgj2kMGcgYC)
