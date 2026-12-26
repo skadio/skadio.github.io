@@ -1,4 +1,4 @@
-<script src="{{ base_path }}/assets/js/main.min.js"></script>
-
-{% include analytics.html %}
-{% include /comments-providers/scripts.html %}
+<script src="{{ base_path }}/assets/js/main.js"></script>
+{% if site.analytics.provider == "google-universal" and page.analytics != false %}
+  {% include analytics-providers/google-universal.html %}
+{% endif %}
