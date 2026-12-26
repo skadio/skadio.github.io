@@ -17,7 +17,7 @@ author_profile: true
 
 |   İ  |  Ö   | Ü    |   Ç   |   Ğ   |  Ş   |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| \.{I} | \"{O} |  \"{U} | \c{C} | \u{G} |  \c{S}  |
+| \\.{I} | \\"{O} |  \\"{U} | \c{C} | \u{G} |  \c{S}  |
 
 ---
 
@@ -39,21 +39,9 @@ A rich set of resources on [Constraint Technology](http://www.it.uu.se/research/
 ### Best Papers in Computer Science
 
 
-Collections of best papers and most cited papers in computer science can be found [here](http://jeffhuang.com/best_paper_awards.html) and [here](https://aminer.org/bestpaper).
+Collections of best papers and most cited papers in computer science can be found [here](http://jeffhuang.com/best_paper_awards.html).
 
 ---
-
-### Programming Interview Questions
-
-Excellent list of technical [programming interview questions](http://www.ardendertat.com/2012/01/09/programming-interview-questions/) with detailed explanations – thanks to [Arden Dertat @ Netflix](http://www.ardendertat.com/)! 
-
-------
-
-### Publish Optimally
-
-Conferences by [location](http://gradutrip.com/) --thanks to [Alex Beutel @ Google](http://alexbeutel.com/)!
-
-------
 
 ### Classical Antiquity Travel
 
