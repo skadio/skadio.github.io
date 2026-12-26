@@ -37,5 +37,10 @@
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
-@import "vendor/magnific-popup/magnific-popup";
+
+// Preserve the fixed icon spacing previously supplied by Academicons.
+.fa-fw {
+  width: 1.28571429em;
+}
+
 @import "print";

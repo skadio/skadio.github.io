@@ -158,6 +158,10 @@
   }
 }
 
+.author__urls-wrapper button.open + .author__urls {
+  display: block;
+}
+
 .author__urls {
   display: none;
   position: absolute;
