@@ -11,6 +11,7 @@ author_profile: true
 - [Forge](https://skadio.github.io/forge/) — Foundational Optimization Representations <br> <span style="color:green">The first foundational pre-trained model for mixed-integer programs. Generalizes across problems, sizes, and tasks.</span>
 - [Mab2Rec](https://fidelity.github.io/mab2rec) — Bandit-based Recommender Systems <br> <span style="color:green">Downloaded more than **3M+** times in the AI community. Deployed by enterprises worldwide.</span>
 - [Text2Model](https://skadio.github.io/text2model/) — LLM Modeling Copilots <br> <span style="color:green">Streamline LLM copilot development, evaluation, and deployment.</span>
+- [StarLens](https://skadio.github.io/starlens/) — Search and explore your GitHub stars. <br><span style="color:green">Semantic search in the browser via quantized MiniLM  Transformers.js running ONNX in WebAssembly.</span>
 
 ---
 
