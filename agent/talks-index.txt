@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+permalink: /talks/index.md
+---
+{% assign original = site.pages | where: 'url', '/talks.md' | first %}{{ original.content | strip }}

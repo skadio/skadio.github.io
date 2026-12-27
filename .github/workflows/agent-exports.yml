@@ -1,0 +1,20 @@
+name: Agent exports
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Regenerate Markdown and research catalog
+        run: python3 _scripts/export.py
+      - name: Check for stale or missing exports
+        run: |
+          python3 _scripts/verify.py
+          if [ -n "$(git status --porcelain -- agent data/publications.json llms.txt)" ]; then
+            echo "::error::Run python _scripts/export.py and include the regenerated files in your commit."
+            exit 1
+          fi

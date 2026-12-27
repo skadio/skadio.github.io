@@ -97,6 +97,11 @@ kramdown:
 
 
 defaults:
+  # Downloads remain linked from their pages, but are not HTML documents.
+  - scope:
+      path: "files"
+    values:
+      sitemap: false
   - scope:
       path: ""
       type: pages

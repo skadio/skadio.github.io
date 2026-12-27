@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+permalink: /service/index.md
+---
+{% assign original = site.pages | where: 'url', '/service.md' | first %}{{ original.content | strip }}
