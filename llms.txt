@@ -1,6 +1,6 @@
-# Serdar Kadıoğlu
+# Serdar Kadioglu
 
-> Academic and professional site covering applied AI, machine learning, automated reasoning and optimization.
+> Serdar Kadioglu is Chief AI Officer at Northwestern Mutual and an Visiting Associate Professor in the Department of Computer Science at Brown University. As a founding member of the AI Center at Fidelity Investments, Serdar Kadioglu led the enterprise AI strategy, innovation, and execution. Serdar Kadioglu's earlier career includes leading applied research at Oracle and product development at Adobe. Serdar Kadioglu specializes in driving enterprise-scale AI strategy and transformation through AI-native leadership. Leading cutting-edge research and delivering production-ready AI solutions with measurable business impact. Proven success in building and scaling global AI teams across financial and technical sectors. Established strategic partnerships with leading institutions across academia and industry, including Harvard, CMU, Amazon, and NVIDIA. Recognized thought leader and frequent keynote speaker on Applied AI.
 
 ## Pages
 
