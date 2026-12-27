@@ -1,0 +1,13 @@
+#!/bin/sh
+# Opt-in local generation for a repository published directly from a branch.
+set -eu
+if git diff --cached --quiet -- _pages _config.yml _scripts/export.py; then
+  exit 0
+fi
+if ! git diff --quiet -- _pages _config.yml _scripts/export.py agent data/publications.json llms.txt; then
+  echo "Agent exports need the staged sources. Stage or stash remaining changes to these files first." >&2
+  exit 1
+fi
+python _scripts/export.py
+python _scripts/verify.py
+git add -- agent/*.txt data/publications.json llms.txt

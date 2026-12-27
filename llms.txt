@@ -1,0 +1,15 @@
+# Serdar Kadıoğlu
+
+> Academic and professional site covering applied AI, machine learning, automated reasoning and optimization.
+
+## Pages
+
+- [Applied AI in Industry](https://skadio.github.io/index.md): Professional biography, industry leadership and research interests.
+- [Publications](https://skadio.github.io/publications/index.md): Research papers, patents, theses, slides and supplementary material.
+- [Talks](https://skadio.github.io/talks/index.md): Invited talks, tutorials, keynotes and recordings.
+- [Teaching](https://skadio.github.io/teaching/index.md): Courses, supervision, student research and teaching resources.
+- [Service](https://skadio.github.io/service/index.md): Conference organization, editorial roles and professional service.
+- [Software](https://skadio.github.io/software/index.md): Open-source AI, machine learning and optimization projects.
+- [Resources](https://skadio.github.io/resources/index.md): Academic, technical and reference resources.
+- [Terms and Privacy Policy](https://skadio.github.io/terms/index.md): Terms and privacy policy.
+- [Sitemap](https://skadio.github.io/sitemap/index.md): Directory of public pages.

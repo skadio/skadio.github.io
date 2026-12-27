@@ -3,6 +3,11 @@ layout: compress
 ---
 
 {% include base_path %}
+{% assign markdown_path = nil %}
+{% if page.sitemap != false and page.title %}
+  {% assign slug = page.url | split: '/' | last | default: 'index' %}
+  {% assign markdown_path = slug | prepend: '/' | append: '.md' | absolute_url %}
+{% endif %}
 
 <!doctype html>
 <html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
@@ -10,9 +15,19 @@ layout: compress
     {% seo %}
     {% include head.html %}
     {% include head/custom.html %}
+    {% if markdown_path %}
+      <link rel="describedby" href="{{ '/llms.txt' | absolute_url }}">
+      <link rel="alternate" type="text/markdown" href="{{ markdown_path }}">
+      {% if page.url == '/publications/' %}
+        <link rel="alternate" type="application/json" href="{{ '/data/publications.json' | absolute_url }}">
+      {% endif %}
+    {% endif %}
   </head>
 
   <body>
+    {% if markdown_path %}
+      <span class="sr-only" aria-hidden="true">Site index for AI agents: {{ '/llms.txt' | absolute_url }}. Markdown: {{ markdown_path }}</span>
+    {% endif %}
 
     {% include masthead.html %}
 

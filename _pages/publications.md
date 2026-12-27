@@ -120,7 +120,7 @@ author_profile: true
 <span style="color:green">Finalist at the AIMMS-MOPTA Optimization Modeling Competition</span>, [[Brown News]](http://cs.brown.edu/news/2021/08/11/brown-cs-team-takes-third-place-thirteenth-modeling-and-optimization-competition/)
 * `European Journal on Comb. Opt. 2019` [Core group placement: allocation and provisioning of heterogeneous resources](https://link.springer.com/article/10.1007/s13675-018-0095-9)
 * `CoRR 2017` [Column generation for interaction coverage in combinatorial software testing](https://arxiv.org/abs/1712.07081)
-* [Heterogeneous resource allocation in cloud management](http://ieeexplore.ieee.org/document/7778589/)
+* `IEEE NCA 2016` [Heterogeneous resource allocation in cloud management](http://ieeexplore.ieee.org/document/7778589/)
 *  `CP 2016` [Availability optimization in cloud-based In-memory data grids](http://link.springer.com/chapter/10.1007%2F978-3-319-44953-1_42)
 * `CP 2015` [Optimizing the cloud service experience using constraint programming](http://link.springer.com/chapter/10.1007%2F978-3-319-23219-5_43)
 * `CPAIOR 2010` [Upper bounds on the number of solutions of binary integer programs](https://link.springer.com/chapter/10.1007/978-3-642-13520-0_24)

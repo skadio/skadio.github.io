@@ -1,0 +1,22 @@
+---
+layout: null
+sitemap: false
+permalink: /sitemap.md
+---
+> Site index: [https://skadio.github.io/llms.txt](https://skadio.github.io/llms.txt)
+
+# Sitemap — Serdar Kadıoğlu
+
+Directory of public pages.
+
+[Original page](https://skadio.github.io/sitemap/)
+
+- [Applied AI in Industry](https://skadio.github.io/)
+- [Publications](https://skadio.github.io/publications/)
+- [Talks](https://skadio.github.io/talks/)
+- [Teaching](https://skadio.github.io/teaching/)
+- [Service](https://skadio.github.io/service/)
+- [Software](https://skadio.github.io/software/)
+- [Resources](https://skadio.github.io/resources/)
+- [Terms and Privacy Policy](https://skadio.github.io/terms/)
+- [Sitemap](https://skadio.github.io/sitemap/)

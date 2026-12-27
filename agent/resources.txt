@@ -1,0 +1,40 @@
+---
+layout: null
+sitemap: false
+permalink: /resources.md
+---
+> Site index: [https://skadio.github.io/llms.txt](https://skadio.github.io/llms.txt)
+
+# Resources — Serdar Kadıoğlu
+
+Academic, technical and reference resources.
+
+[Original page](https://skadio.github.io/resources/)
+
+### LaTeX Turkish Characters
+
+|    ı  |  ö    | ü     |   ç   |   ğ    |  ş    |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+|   {\i} | \\"{o} |  \\"{u}     | \c{c}     |  \u{g}     |  \c{s}  |
+
+|   İ  |  Ö   | Ü    |   Ç   |   Ğ   |  Ş   |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| \\.{I} | \\"{O} |  \\"{U} | \c{C} | \u{G} |  \c{S}  |
+
+### Turkish Text Correction
+
+[Great website](http://www.deasciifier.com/) that fixes issues with Turkish characters in a given text.
+
+### Constraint Technology and Optimization
+
+A rich set of resources on [Constraint Technology](http://www.it.uu.se/research/group/astra/resources/constraint) compiled by the [Combinatorial Optimization Group](http://www.it.uu.se/research/group/astra/) and great MOOCs:
+* [Discrete Optimization](https://www.coursera.org/learn/discrete-optimization) on Coursera. [YouTube trailer](https://www.youtube.com/watch?v=Y2Cv_cdKo0A).
+* [Modeling Discrete Optimization](https://www.coursera.org/learn/basic-modeling#syllabus) on Coursera. [YouTube trailer](https://www.youtube.com/watch?v=mN-XvxgeDhc).
+
+### Best Papers in Computer Science
+
+Collections of best papers and most cited papers in computer science can be found [here](http://jeffhuang.com/best_paper_awards.html).
+
+### Classical Antiquity Travel
+
+[Archaeological atlas](http://vici.org/) of classical antiquity.

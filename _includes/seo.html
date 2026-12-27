@@ -101,27 +101,39 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.og_image %}
-  <script type="application/ld+json">
-    {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
-    }
-  </script>
-{% endif %}
-
 {% if site.social %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": {{ '/#person' | absolute_url | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": {{ site.social.name | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ site.og_image | absolute_url | jsonify }},
+      "jobTitle": ["Chief AI Officer", "Visiting Associate Professor"],
+      "worksFor": {"@type": "Organization", "name": "Northwestern Mutual"},
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "Brown University"},
+      "sameAs": {{ site.social.links | push: site.author.dblp | jsonify }}
     }
   </script>
+  {% if page.url == '/publications/' %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Serdar Kadıoğlu’s research catalog",
+        "description": "Publications, patents and theses grouped by topic, with source links.",
+        "creator": {"@id": {{ '/#person' | absolute_url | jsonify }}},
+        "url": {{ page.url | absolute_url | jsonify }},
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": {{ '/data/publications.json' | absolute_url | jsonify }}
+        }
+      }
+    </script>
+  {% endif %}
 {% endif %}
 
 {% if site.google_site_verification %}
